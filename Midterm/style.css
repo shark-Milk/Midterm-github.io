@@ -1,0 +1,124 @@
+.menu{
+    grid-area:menu;
+background-color:#667761;
+border-radius: var(--main-radius);
+padding:var(--main-padding);
+justify-content: space-between;
+display: flex;:root{
+    --main-radius: 5px;
+    --main-padding: 5px;
+    --black:#150203;
+    --gray:#726f70;
+    
+}
+}
+.container{
+    display:grid;
+    height: 100vh;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr;
+    grid-gap:1erm;
+    grid-template-areas: 
+    "menu menu"
+    "Photo Accomplishments"
+    "Papers Papers"
+    "Goals life";
+   
+}
+
+
+.menu a{
+    color: black;
+    text-decoration: none;
+    font-size: 16px;
+  border-radius: var(--main-radius);
+padding:var(--main-padding);
+}
+#Photo{
+    background-color:#917c78 ;
+    grid-area:Photo;
+     border-radius: var(--main-radius);
+padding:var(--main-padding);
+}
+.Books img{
+height:50%;
+width: 50%;
+ border-radius: var(--main-radius);
+padding:var(--main-padding);
+}
+.section1 h1{
+text-align:left;
+text-decoration: underline;
+}
+.section1{
+    text-align: left;
+    font-size:17px;
+}
+#Accomplishments{
+    background-color: #917c78;
+    grid-area:Accomplishments;
+    border-radius: var(--main-radius);
+    padding:var(--main-padding);
+    line-height: 2;
+}
+#Papers{
+    background-color: #EAE1DF;
+    grid-area:Papers;
+border-radius: var(--main-radius);
+padding:var(--main-padding);
+}
+.Books{
+   border-radius: var(--main-radius);
+padding:var(--main-padding);
+justify-content: space-between;
+    font-size:17px;
+      display:flex;
+     
+}
+#Papers h1{
+    text-align:left;
+text-decoration: underline;
+}
+#life{
+   background-color: #B79492;
+    grid-area:life;
+    border-radius: var(--main-radius);
+padding:var(--main-padding);
+
+}
+.section3 h1{
+    text-align:left;
+text-decoration: underline;
+}
+.section3{
+     text-align:left;
+    font-size:17px;
+      line-height: 2;
+}
+#Goals{
+    background-color: #B79492;
+    grid-area:Goals;
+    border-radius: var(--main-radius);
+padding:var(--main-padding);
+}
+@media only screen and  (max-width: 500px){
+ .container{
+   grid-template-columns: 1fr;
+   grid-template-rows: .5fr 1fr 1fr 1fr 1fr 1.5fr;
+   grid-template-areas:
+   "menu"
+   "Photo"
+   "Accomplishments"
+   "Papers"
+   "Goals"
+   "Life"
+   ;
+ }
+.Books{
+    display: flex;
+    flex-direction: column;
+}
+#life{
+    grid-column: 1/-1;
+}
+}
